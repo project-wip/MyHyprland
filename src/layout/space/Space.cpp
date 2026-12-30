@@ -115,13 +115,7 @@ PHLWORKSPACE CSpace::workspace() const {
 }
 
 void CSpace::toggleTargetFloating(SP<ITarget> t) {
-    t->setWasTiling(true);
-    m_algorithm->setFloating(t, !t->floating());
-    t->setWasTiling(false);
-
-    m_parent->updateWindows();
-
-    recalculate();
+    // deleted this function so normal toggle is never on
 }
 
 CBox CSpace::targetPositionLocal(SP<ITarget> t) const {

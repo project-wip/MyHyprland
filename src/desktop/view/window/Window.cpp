@@ -1303,7 +1303,7 @@ void CWindow::mapWindow() {
             requestedFSMonitor = MONITOR_INVALID;
         }
 
-        m_target->setFloatingInitial(m_ruleApplicator->static_.floating.value_or(m_target->floating()));
+        m_target->setFloatingInitial(true);
         m_target->setPseudo(m_ruleApplicator->static_.pseudo.value_or(m_target->isPseudo()));
         if (m_ruleApplicator->static_.noInitialFocus.value_or(sc<bool>(m_state & WINDOW_STATE_NO_INITIAL_FOCUS)))
             m_state |= WINDOW_STATE_NO_INITIAL_FOCUS;
