@@ -33,6 +33,7 @@ jobs:
           cp build/hyprpm/hyprpm hyprland/
           cp -r example/ hyprland/
           cp -r assets/ hyprland/
+          cp -P /usr/lib/libhyprtoolkit-lua.so* hyprland/
           tar -cvJf Hyprland.tar.xz hyprland
 
       - name: Release
