@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="assets/hyprland_full.png" alt="Hyprland wordmark and raindrop in the MyHyprland dark red gradient theme, with a not associated disclaimer" width="900">
+
 # MyHyprland
 
 **A traditional desktop experience, powered by Hyprland.**
@@ -16,9 +18,17 @@ A floating-first desktop environment built on Hyprland, focused on familiar wind
 
 ---
 
-## Features
+## About
 
-MyHyprland builds on Hyprland with a desktop experience centered around floating windows.
+MyHyprland is an independent desktop project built on the Hyprland Wayland compositor. It aims to provide a familiar, traditional desktop experience while keeping the flexibility and visual capabilities of Hyprland.
+
+<div align="center">
+<img src="assets/hyprland_short.png" alt="Hyprland raindrop mark" width="72">
+<br>
+<sub>Built on Hyprland · Not affiliated with or endorsed by the Hyprland project.</sub>
+</div>
+
+## Features
 
 - **Floating-first window management** — windows open floating by default.
 - **Hyprland foundation** — built on Hyprland's Wayland compositor and its existing capabilities.
@@ -29,7 +39,7 @@ MyHyprland is actively being developed. Features and behavior may change.
 
 ## Gallery
 
-Screenshots will be added as the desktop experience develops.
+Screenshots of the desktop experience will be added as development progresses.
 
 ## Installation
 
@@ -40,7 +50,8 @@ MyHyprland is currently distributed as a development build.
 3. Download its artifact and extract it.
 4. Follow the setup instructions included with that build, if provided.
 
-Build artifacts are intended for testing and may not yet provide a complete installation experience.
+> [!NOTE]
+> Build artifacts are intended for testing and may not yet provide a complete installation experience.
 
 ## Configuration
 
@@ -50,10 +61,7 @@ MyHyprland-specific defaults and behavior are still evolving.
 
 ## Roadmap
 
-Planned work includes:
-
-- Establish a distinct visual identity and branding.
-- Develop a cohesive default desktop experience.
+- Establish a cohesive default desktop experience.
 - Refine floating-window behavior and interactions.
 - Add screenshots and installation documentation.
 - Document MyHyprland-specific configuration and keybinds.
@@ -68,7 +76,8 @@ Thanks to the Hyprland developers and the upstream projects and contributors tha
 
 <div align="center">
 
-**MyHyprland** · A desktop experience built on Hyprland
+**MyHyprland**  
+<sub>A desktop experience built on Hyprland</sub>
 
 </div>
 
@@ -76,7 +85,6 @@ Thanks to the Hyprland developers and the upstream projects and contributors tha
 
 [Hyprland]: https://github.com/hyprwm/Hyprland
 [Configure]: https://wiki.hypr.land/configuring/
-[Install]: https://wiki.hypr.land/getting-started/installation/
 [Workflow]: https://github.com/project-wip/MyHyprland/actions
 [License]: LICENSE
 [Pull Requests]: https://github.com/project-wip/MyHyprland/pulls
@@ -85,7 +93,7 @@ Thanks to the Hyprland developers and the upstream projects and contributors tha
 <!----------------------------------{ Badges }--------------------------------->
 
 [Badge Workflow]: https://github.com/project-wip/MyHyprland/actions/workflows/ci.yaml/badge.svg
-[Badge Issues]: https://img.shields.io/github/issues/project-wip/MyHyprland
-[Badge Pull Requests]: https://img.shields.io/github/issues-pr/project-wip/MyHyprland
-[Badge Language]: https://img.shields.io/github/languages/top/project-wip/MyHyprland
-[Badge License]: https://img.shields.io/github/license/project-wip/MyHyprland
+[Badge Issues]: https://img.shields.io/github/issues/project-wip/MyHyprland?style=flat-square&color=8b0000
+[Badge Pull Requests]: https://img.shields.io/github/issues-pr/project-wip/MyHyprland?style=flat-square&color=8b0000
+[Badge Language]: https://img.shields.io/github/languages/top/project-wip/MyHyprland?style=flat-square&color=8b0000
+[Badge License]: https://img.shields.io/github/license/project-wip/MyHyprland?style=flat-square&color=8b0000
