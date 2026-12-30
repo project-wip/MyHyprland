@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/hyprland_full.png" alt="Hyprland wordmark and raindrop in the MyHyprland dark red gradient theme, with a not associated disclaimer" width="900">
+<img src="assets/logo/branding/full.png" alt="MyHyprland custom red gradient emblem and WIPBlade wordmark" width="900">
 
 # MyHyprland
 
@@ -23,7 +23,7 @@ A floating-first desktop environment built on Hyprland, focused on familiar wind
 MyHyprland is an independent desktop project built on the Hyprland Wayland compositor. It aims to provide a familiar, traditional desktop experience while keeping the flexibility and visual capabilities of Hyprland.
 
 <div align="center">
-<img src="assets/hyprland_short.png" alt="Hyprland raindrop mark" width="72">
+<img src="assets/logo/branding/symbol.png" alt="MyHyprland geometric emblem" width="72">
 <br>
 <sub>Built on Hyprland · Not affiliated with or endorsed by the Hyprland project.</sub>
 </div>
